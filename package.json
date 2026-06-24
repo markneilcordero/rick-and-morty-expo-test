@@ -1,5 +1,5 @@
 {
-  "name": "rick-and-morty-expo-test",
+  "name": "rick-and-morty-explorer",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "dependencies": {
